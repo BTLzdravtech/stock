@@ -82,11 +82,6 @@ msgid "Advance Configuration"
 msgstr "Configuración Avanzada"
 
 #. module: stock_ux
-#: model:ir.model.fields,field_description:stock_ux.field_res_config_settings__delivery_slip_add_product_name
-msgid "Agregar el nombre del producto a la descripción de origen"
-msgstr ""
-
-#. module: stock_ux
 #: model:res.groups,name:stock_ux.allow_picking_cancellation
 msgid "Allow picking cancellation"
 msgstr "Permitir cancelar transferencias"
@@ -143,6 +138,16 @@ msgstr "Movimientos Asignados"
 #: model:ir.model.fields,field_description:stock_ux.field_stock_warehouse_orderpoint__message_attachment_count
 msgid "Attachment Count"
 msgstr "Nº de archivos adjuntos"
+
+#. module: stock_ux
+#: model_terms:ir.ui.view,arch_db:stock_ux.view_stock_quant_tree_inventory_editable_inherit
+msgid "Available"
+msgstr "Disponible"
+
+#. module: stock_ux
+#: model_terms:ir.ui.view,arch_db:stock_ux.report_inventory
+msgid "Available Quantity"
+msgstr "Cantidad disponible"
 
 #. module: stock_ux
 #: model_terms:ir.ui.view,arch_db:stock_ux.view_picking_internal_search
@@ -256,6 +261,11 @@ msgstr "Ajustes de configuración"
 #: model_terms:ir.ui.view,arch_db:stock_ux.view_stock_operation_wizard_form
 msgid "Confirm"
 msgstr "Confirmar"
+
+#. module: stock_ux
+#: model_terms:ir.ui.view,arch_db:stock_ux.report_inventory
+msgid "Counted Quantity"
+msgstr "Cantidades contadas"
 
 #. module: stock_ux
 #: model:ir.model.fields,field_description:stock_ux.field_stock_operation_wizard__create_uid
@@ -545,6 +555,11 @@ msgid "Import Template for Products"
 msgstr "Plantilla de importación de productos"
 
 #. module: stock_ux
+#: model:ir.model.fields,field_description:stock_ux.field_res_config_settings__delivery_slip_origin_only
+msgid "Imprimir solo la descripción de origen"
+msgstr ""
+
+#. module: stock_ux
 #: model:ir.model.fields,field_description:stock_ux.field_stock_warehouse__reception_steps
 msgid "Incoming Shipments"
 msgstr ""
@@ -788,6 +803,11 @@ msgid "Observations"
 msgstr "Observaciones"
 
 #. module: stock_ux
+#: model_terms:ir.ui.view,arch_db:stock_ux.report_inventory
+msgid "On Hand Quantity"
+msgstr "Cantidad a la mano"
+
+#. module: stock_ux
 #: model_terms:ir.ui.view,arch_db:stock_ux.view_picking_internal_search
 msgid "Operation Type"
 msgstr "Tipo de operación"
@@ -889,6 +909,14 @@ msgid ""
 msgstr ""
 
 #. module: stock_ux
+#: model_terms:ir.ui.view,arch_db:stock_ux.res_config_settings_view_form
+msgid ""
+"Por defecto se imprime el producto con su código y, debajo, lo que la "
+"descripción de origen agrega al producto. Si marca esta opción, se imprime "
+"solo la descripción de origen."
+msgstr ""
+
+#. module: stock_ux
 #: model:ir.model,name:stock_ux.model_product_template
 #: model:ir.model.fields,field_description:stock_ux.field_stock_picking_zpl_lines__name
 #: model:ir.model.fields,field_description:stock_ux.field_stock_product_zpl_lines__product_id
@@ -972,10 +1000,11 @@ msgstr ""
 
 #. module: stock_ux
 #: model:ir.model.fields,field_description:stock_ux.field_stock_product_zpl_lines__quantity
+#: model_terms:ir.ui.view,arch_db:stock_ux.report_inventory
 #: model_terms:ir.ui.view,arch_db:stock_ux.view_picking_label_custom_qty
 #: model_terms:ir.ui.view,arch_db:stock_ux.view_template_label_variant_qty
 msgid "Quantity"
-msgstr ""
+msgstr "Cantidad"
 
 #. module: stock_ux
 #: model:ir.model.fields,help:stock_ux.field_stock_move_line__product_uom_qty_location
